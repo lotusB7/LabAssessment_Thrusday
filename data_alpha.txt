@@ -1,0 +1,1 @@
+we use git status to know in which branch we are working currently.
